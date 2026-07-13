@@ -11,6 +11,19 @@ Ollama Cloud access through the local Ollama daemon.
 The API talks to Ollama at `http://localhost:11434` and defaults to the
 `minimax-m3:cloud` model.
 
+## Workout knowledge
+
+- `knowledge/workout-source-catalog.md` — searchable extraction of the local
+  workout PDFs, including their daily schedules
+- `knowledge/researched-exercise-library.md` — evidence-informed exercise
+  library for strength, visible abs, aerobic fitness, and flexibility
+- `knowledge/home-bodyweight-5kg-dumbbells.md` — no-buy exercise menu and home
+  templates using only bodyweight and 5 kg dumbbells
+- `knowledge/personalized-plan-2026.md` — personalized training, walking,
+  mobility, recovery, and vegetarian-nutrition plan through December 2026
+- `knowledge/vegetarian-nutrition-framework.md` — dairy-and-egg vegetarian meal
+  structure supporting the personalized plan and protein target
+
 ## Prerequisites
 
 - Node.js 20.9 or newer
