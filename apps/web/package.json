@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "build": "next build",
-    "dev": "next dev --port 3000",
+    "dev": "next dev --hostname 127.0.0.1 --port ${WEB_PORT:-58323}",
     "lint": "eslint . --max-warnings=0",
-    "start": "next start --port 3000",
+    "start": "next start --hostname 127.0.0.1 --port ${WEB_PORT:-58323}",
     "test": "echo 'No frontend tests yet'",
     "typecheck": "tsc --noEmit"
   },

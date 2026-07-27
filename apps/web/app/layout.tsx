@@ -3,8 +3,8 @@ import type { ReactNode } from 'react';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Routine Workout',
-  description: 'A local-first workout companion',
+  title: 'Routine / Daily Training',
+  description: 'A personal, local-first workout and recovery companion',
 };
 
 export default function RootLayout({

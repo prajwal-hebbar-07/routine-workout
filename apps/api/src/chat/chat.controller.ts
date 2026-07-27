@@ -8,6 +8,6 @@ export class ChatController {
 
   @Post()
   chat(@Body() request: ChatRequestDto) {
-    return this.chatService.chat(request.message);
+    return this.chatService.chat(request.message, request.context);
   }
 }

@@ -1,8 +1,13 @@
-import { IsString, MaxLength, MinLength } from 'class-validator';
+import { IsOptional, IsString, MaxLength, MinLength } from 'class-validator';
 
 export class ChatRequestDto {
   @IsString()
   @MinLength(1)
   @MaxLength(10_000)
   message!: string;
+
+  @IsOptional()
+  @IsString()
+  @MaxLength(4_000)
+  context?: string;
 }

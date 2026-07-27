@@ -4,11 +4,11 @@ import { AppModule } from './app.module';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
-  const port = Number(process.env.PORT ?? 3001);
+  const port = Number(process.env.PORT ?? 58324);
 
   app.setGlobalPrefix('api');
   app.enableCors({
-    origin: process.env.WEB_ORIGIN ?? 'http://localhost:3000',
+    origin: process.env.WEB_ORIGIN ?? 'http://routine.hebbars.in',
   });
   app.useGlobalPipes(
     new ValidationPipe({
@@ -18,7 +18,7 @@ async function bootstrap() {
     }),
   );
 
-  await app.listen(port);
+  await app.listen(port, '127.0.0.1');
   console.log(`API listening at http://localhost:${port}/api`);
 }
 
